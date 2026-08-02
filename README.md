@@ -50,4 +50,5 @@ Aplikasi web untuk mendeteksi dan mengklasifikasikan kualitas biji kopi Arabika 
 
 4. Buka browser ke `http://localhost:8501`
 
+5. Deploy https://coffee-bean-detection-apps.streamlit.app/
 ## Struktur Project
